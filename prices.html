@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Учебный калькулятор стоимости ремонта | Emil</title>
+    <meta
+      name="description"
+      content="Калькулятор складывает работу и детали. Учебные примеры суммы за осмотр, чистку компьютера и замену экрана телефона."
+    />
+    <meta name="theme-color" content="#f3f5fa" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/wrench.svg" />
+    <link rel="stylesheet" href="assets/fonts/rubik.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap masthead">
+        <div class="masthead-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p class="brand-description">Мастерская ПК и телефонов</p>
+        </div>
+        <div class="masthead-quick">
+          <a href="prices.html" class="quiet-link"
+            >Калькулятор<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true" /></a
+          ><a href="booking.html" class="button"
+            >Подготовить заявку<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Основное меню">
+        <ul class="wrap">
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <a href="computer.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт ПК</a
+            >
+          </li>
+          <li>
+            <a href="phone.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт телефонов</a
+            >
+          </li>
+          <li>
+            <a href="diagnostics.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/scan-line.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Диагностика</a
+            >
+          </li>
+          <li>
+            <a href="prices.html" aria-current="page"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/calculator.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Цены</a
+            >
+          </li>
+          <li>
+            <a href="journal.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/book-open.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Журнал</a
+            >
+          </li>
+          <li class="nav-booking">
+            <a href="booking.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/clipboard-list.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Запись</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Путь к странице">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li aria-current="page">Цены</li>
+        </ol>
+      </nav>
+      <section class="tool-intro">
+        <h1>Калькулятор ремонта</h1>
+        <p class="lead">
+          Выберите услугу, затем введите сумму за детали и материалы. Все суммы учебные.
+        </p>
+      </section>
+      <section class="tool-grid" aria-label="Инструмент">
+        <form class="tool-form" data-tool="prices" novalidate>
+          <fieldset disabled>
+            <div class="field">
+              <label for="service">Услуга</label
+              ><select id="service" name="service" required aria-describedby="field-error">
+                <option value="">Выберите услугу</option>
+                <option value="inspection">Базовый осмотр</option>
+                <option value="cleaning">Чистка ПК</option>
+                <option value="screen">Замена экрана</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="materials">Детали и материалы, ₽</label
+              ><input
+                id="materials"
+                name="materials"
+                inputmode="decimal"
+                maxlength="10"
+                aria-describedby="materials-help field-error"
+                required
+              /><small id="materials-help">Если материалы в примере не нужны, введите 0 ₽.</small>
+            </div>
+            <p id="field-error" class="field-error" role="alert" hidden></p>
+            <button class="button" type="button">Рассчитать</button>
+          </fieldset>
+          <noscript><p>Для работы формы включите JavaScript в браузере.</p></noscript>
+        </form>
+        <aside class="tool-side">
+          <section class="result" id="result" aria-live="polite" aria-atomic="true">
+            <h2>Учебный расчёт</h2>
+            <p class="result-detail">Здесь появятся стоимость работы, материалы и итог.</p>
+          </section>
+          <section class="tool-note">
+            <div class="icon-title">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/calculator.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h2>Из чего складывается сумма</h2>
+            </div>
+            <p>Работа + детали и материалы. Пример: 1 500 ₽ + 400 ₽ = 1 900 ₽.</p>
+          </section>
+        </aside>
+      </section>
+      <section class="section">
+        <div class="section-head">
+          <h2>Сколько стоит работа в примерах</h2>
+          <p>В таблице приведены суммы для калькулятора.</p>
+        </div>
+        <div class="surface rate-panel">
+          <table class="price-table">
+            <thead>
+              <tr>
+                <th scope="col">Услуга</th>
+                <th scope="col">Учебная сумма</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Базовый осмотр</th>
+                <td>500 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Чистка ПК</th>
+                <td>1 500 ₽</td>
+              </tr>
+              <tr>
+                <th scope="row">Замена экрана</th>
+                <td>2 000 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <section class="section split">
+        <div>
+          <div class="section-head"><h2>Если вы ещё не знаете, какая работа нужна</h2></div>
+          <p>
+            Начните с признака неисправности. Например, для медленной работы ПК проверьте нагрузку,
+            а для телефона — сам разъём и зарядку.
+          </p>
+          <a href="diagnostics.html" class="quiet-link"
+            >Подобрать диагностику<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <figure class="photo split-photo">
+          <img
+            src="assets/photos/bench-soldering.jpg"
+            width="950"
+            height="1425"
+            alt="Рабочее место мастера по ремонту электроники"
+            decoding="async"
+            loading="lazy"
+          />
+          <figcaption>
+            <a href="https://www.pexels.com/photo/a-man-fixing-an-electronics-9242260/"
+              >Фото Pexels</a
+            >
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p>Мастерская ремонта ПК и телефонов</p>
+        </div>
+        <nav class="footer-nav" aria-label="Услуги">
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="computer.html">Ремонт ПК</a></li>
+            <li><a href="phone.html">Ремонт телефонов</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Помощь">
+          <h3>Помощь</h3>
+          <ul>
+            <li><a href="diagnostics.html">Диагностика</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="journal.html">Журнал</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </nav>
+        <p class="footnote">Учебный проект. Заявки не отправляются.</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Подбор диагностики ПК и телефонов по симптомам | Emil</title>
+    <meta
+      name="description"
+      content="Выберите устройство и симптом. Подборщик предложит проверку при перегреве, отказе питания, проблеме с экраном или зарядкой."
+    />
+    <meta name="theme-color" content="#f3f5fa" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/wrench.svg" />
+    <link rel="stylesheet" href="assets/fonts/rubik.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap masthead">
+        <div class="masthead-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p class="brand-description">Мастерская ПК и телефонов</p>
+        </div>
+        <div class="masthead-quick">
+          <a href="prices.html" class="quiet-link"
+            >Калькулятор<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true" /></a
+          ><a href="booking.html" class="button"
+            >Подготовить заявку<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Основное меню">
+        <ul class="wrap">
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <a href="computer.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт ПК</a
+            >
+          </li>
+          <li>
+            <a href="phone.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт телефонов</a
+            >
+          </li>
+          <li>
+            <a href="diagnostics.html" aria-current="page"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/scan-line.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Диагностика</a
+            >
+          </li>
+          <li>
+            <a href="prices.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/calculator.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Цены</a
+            >
+          </li>
+          <li>
+            <a href="journal.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/book-open.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Журнал</a
+            >
+          </li>
+          <li class="nav-booking">
+            <a href="booking.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/clipboard-list.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Запись</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Путь к странице">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li aria-current="page">Диагностика</li>
+        </ol>
+      </nav>
+      <section class="tool-intro">
+        <h1>Подбор диагностики</h1>
+        <p class="lead">
+          Выберите устройство и симптом. Подсказка покажет, с какой проверки можно начать.
+        </p>
+      </section>
+      <section class="tool-grid" aria-label="Инструмент">
+        <form class="tool-form" data-tool="diagnostics" novalidate>
+          <fieldset disabled>
+            <div class="field">
+              <label for="device">Устройство</label
+              ><select id="device" name="device" required aria-describedby="field-error">
+                <option value="">Выберите устройство</option>
+                <option value="pc">Компьютер</option>
+                <option value="laptop">Ноутбук</option>
+                <option value="phone">Телефон</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="symptom">Симптом</label
+              ><select id="symptom" name="symptom" required aria-describedby="field-error" disabled>
+                <option value="">Выберите симптом</option>
+              </select>
+            </div>
+            <p id="field-error" class="field-error" role="alert" hidden></p>
+            <button class="button" type="button">Показать подсказку</button>
+          </fieldset>
+          <noscript><p>Для работы формы включите JavaScript в браузере.</p></noscript>
+        </form>
+        <aside class="tool-side">
+          <section class="result" id="result" aria-live="polite" aria-atomic="true">
+            <h2>Результат подбора</h2>
+            <p class="result-detail">Здесь появится подсказка для выбранного симптома.</p>
+          </section>
+          <section class="tool-note">
+            <div class="icon-title">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/info.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h2>Если симптомов несколько</h2>
+            </div>
+            <p>Выберите самый заметный. Остальные перечислите в черновике записи.</p>
+          </section>
+        </aside>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Где проверить симптомы подробнее</h2></div>
+        <div class="shortcut-grid">
+          <article class="surface service-card">
+            <span class="icon-tile" aria-hidden="true"
+              ><img
+                class="icon"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            <h3>Компьютер и ноутбук</h3>
+            <p>Проблемы питания, охлаждения и работы накопителя.</p>
+            <a href="computer.html#faults" class="quiet-link"
+              >Перейти к неисправностям ПК<img
+                class="icon"
+                src="assets/icons/arrow-up-right.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></a>
+          </article>
+          <article class="surface service-card">
+            <span class="icon-tile" aria-hidden="true"
+              ><img
+                class="icon"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            <h3>Телефон</h3>
+            <p>Повреждение экрана, быстрый разряд и проблемы зарядки.</p>
+            <a href="phone.html#faults" class="quiet-link"
+              >Перейти к симптомам телефона<img
+                class="icon"
+                src="assets/icons/arrow-up-right.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></a>
+          </article>
+        </div>
+      </section>
+      <section class="section cta-panel">
+        <div>
+          <h2>Сохраните описание для визита</h2>
+          <p>Модель и повторяемый сбой можно собрать в черновик прямо на сайте.</p>
+        </div>
+        <a href="booking.html" class="button"
+          >Подготовить заявку<img
+            class="icon icon-white"
+            src="assets/icons/arrow-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+        /></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p>Мастерская ремонта ПК и телефонов</p>
+        </div>
+        <nav class="footer-nav" aria-label="Услуги">
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="computer.html">Ремонт ПК</a></li>
+            <li><a href="phone.html">Ремонт телефонов</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Помощь">
+          <h3>Помощь</h3>
+          <ul>
+            <li><a href="diagnostics.html">Диагностика</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="journal.html">Журнал</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </nav>
+        <p class="footnote">Учебный проект. Заявки не отправляются.</p>
+      </div>
+    </footer>
+  </body>
+</html>

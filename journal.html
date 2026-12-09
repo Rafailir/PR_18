@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Журнал Emil: уход за компьютером и телефоном</title>
+    <meta
+      name="description"
+      content="Инструкции о перегреве компьютера, заряде телефона и резервных копиях. Что проверить перед обращением в мастерскую."
+    />
+    <meta name="theme-color" content="#f3f5fa" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/wrench.svg" />
+    <link rel="stylesheet" href="assets/fonts/rubik.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap masthead">
+        <div class="masthead-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p class="brand-description">Мастерская ПК и телефонов</p>
+        </div>
+        <div class="masthead-quick">
+          <a href="prices.html" class="quiet-link"
+            >Калькулятор<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true" /></a
+          ><a href="booking.html" class="button"
+            >Подготовить заявку<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Основное меню">
+        <ul class="wrap">
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <a href="computer.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт ПК</a
+            >
+          </li>
+          <li>
+            <a href="phone.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт телефонов</a
+            >
+          </li>
+          <li>
+            <a href="diagnostics.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/scan-line.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Диагностика</a
+            >
+          </li>
+          <li>
+            <a href="prices.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/calculator.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Цены</a
+            >
+          </li>
+          <li>
+            <a href="journal.html" aria-current="page"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/book-open.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Журнал</a
+            >
+          </li>
+          <li class="nav-booking">
+            <a href="booking.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/clipboard-list.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Запись</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Путь к странице">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li aria-current="page">Журнал</li>
+        </ol>
+      </nav>
+      <section class="journal-title">
+        <h1>Журнал мастерской</h1>
+        <p class="lead">Короткие инструкции по уходу за компьютерами и телефонами.</p>
+      </section>
+      <section class="surface journal-feature">
+        <figure class="photo overlay-source">
+          <img
+            src="assets/photos/repair-workbench.jpg"
+            width="950"
+            height="1689"
+            alt="Техник осматривает ноутбук за верстаком"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <figcaption>
+            <a href="https://www.pexels.com/photo/technician-repairing-laptop-in-workshop-33531806/"
+              >Фото Pexels</a
+            >
+          </figcaption>
+        </figure>
+        <div class="service-copy">
+          <p class="eyebrow">Главная статья</p>
+          <h2>Почему компьютер сильно греется</h2>
+          <p>Проверьте вентиляцию и нагрузку, запишите признаки сбоя перед походом в мастерскую.</p>
+          <a href="overheat.html" class="button"
+            >Читать статью<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Памятки перед обращением</h2></div>
+        <div class="card-grid two">
+          <div class="surface editorial-card">
+            <figure class="photo overlay-source">
+              <img
+                src="assets/photos/phone-repair.jpg"
+                width="950"
+                height="633"
+                alt="Проверка устройства на рабочем столе мастерской"
+                decoding="async"
+                loading="lazy"
+              />
+              <figcaption>
+                <a href="https://www.pexels.com/photo/a-person-repairing-a-smartphone-6754839/"
+                  >Фото Pexels</a
+                >
+              </figcaption>
+            </figure>
+            <article class="surface service-card">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/battery-charging.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h3>Телефон теряет заряд</h3>
+              <p>Что проверить, если батарея садится быстро.</p>
+              <a href="phone.html#battery" class="quiet-link"
+                >Проверка аккумулятора<img
+                  class="icon"
+                  src="assets/icons/arrow-up-right.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></a>
+            </article>
+          </div>
+          <div class="surface editorial-card">
+            <figure class="photo overlay-source">
+              <img
+                src="assets/photos/board-diagnostics.jpg"
+                width="950"
+                height="1690"
+                alt="Техник проверяет устройство на верстаке"
+                decoding="async"
+                loading="lazy"
+              />
+              <figcaption>
+                <a
+                  href="https://www.pexels.com/photo/close-up-of-an-electronic-repair-technician-at-work-40645010/"
+                  >Фото Pexels</a
+                >
+              </figcaption>
+            </figure>
+            <article class="surface service-card">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/shield-check.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h3>Резервная копия</h3>
+              <p>Какие сведения и файлы подготовить перед осмотром ПК.</p>
+              <a href="computer.html#prepare" class="quiet-link"
+                >Список перед визитом<img
+                  class="icon"
+                  src="assets/icons/arrow-up-right.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section cta-panel">
+        <div>
+          <h2>Проверьте свой случай</h2>
+          <p>Выберите устройство и признак неисправности, если нужна подсказка.</p>
+        </div>
+        <a href="diagnostics.html" class="button"
+          >Подобрать проверку<img
+            class="icon icon-white"
+            src="assets/icons/arrow-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+        /></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p>Мастерская ремонта ПК и телефонов</p>
+        </div>
+        <nav class="footer-nav" aria-label="Услуги">
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="computer.html">Ремонт ПК</a></li>
+            <li><a href="phone.html">Ремонт телефонов</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Помощь">
+          <h3>Помощь</h3>
+          <ul>
+            <li><a href="diagnostics.html">Диагностика</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="journal.html">Журнал</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </nav>
+        <p class="footnote">Учебный проект. Заявки не отправляются.</p>
+      </div>
+    </footer>
+  </body>
+</html>

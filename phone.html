@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ремонт телефонов: экран, батарея и зарядка | Emil</title>
+    <meta
+      name="description"
+      content="Узнайте, что проверить при разбитом экране, быстрой разрядке и проблемах с зарядкой телефона. Советы по подготовке устройства к ремонту."
+    />
+    <meta name="theme-color" content="#f3f5fa" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/wrench.svg" />
+    <link rel="stylesheet" href="assets/fonts/rubik.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap masthead">
+        <div class="masthead-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p class="brand-description">Мастерская ПК и телефонов</p>
+        </div>
+        <div class="masthead-quick">
+          <a href="prices.html" class="quiet-link"
+            >Калькулятор<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true" /></a
+          ><a href="booking.html" class="button"
+            >Подготовить заявку<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Основное меню">
+        <ul class="wrap">
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <a href="computer.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт ПК</a
+            >
+          </li>
+          <li>
+            <a href="phone.html" aria-current="page"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт телефонов</a
+            >
+          </li>
+          <li>
+            <a href="diagnostics.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/scan-line.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Диагностика</a
+            >
+          </li>
+          <li>
+            <a href="prices.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/calculator.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Цены</a
+            >
+          </li>
+          <li>
+            <a href="journal.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/book-open.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Журнал</a
+            >
+          </li>
+          <li class="nav-booking">
+            <a href="booking.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/clipboard-list.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Запись</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Путь к странице">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li aria-current="page">Ремонт телефонов</li>
+        </ol>
+      </nav>
+      <section class="surface service-hero">
+        <div class="service-copy">
+          <h1>Ремонт телефонов</h1>
+          <p class="lead">
+            Осматриваем экран, аккумулятор и разъём зарядки. Если телефон падал, проверяем и плату.
+          </p>
+          <div class="action-row">
+            <a href="#faults" class="button"
+              >Выбрать симптом<img
+                class="icon icon-white"
+                src="assets/icons/arrow-right.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true" /></a
+            ><a href="prices.html" class="button secondary">Калькулятор</a>
+          </div>
+        </div>
+        <figure class="photo overlay-source">
+          <img
+            src="assets/photos/phone-repair.jpg"
+            width="950"
+            height="633"
+            alt="Проверка устройства на рабочем столе мастерской"
+            decoding="async"
+            fetchpriority="high"
+          />
+          <figcaption>
+            <a href="https://www.pexels.com/photo/a-person-repairing-a-smartphone-6754839/"
+              >Фото Pexels</a
+            >
+          </figcaption>
+        </figure>
+      </section>
+      <nav class="jump-nav" aria-label="Разделы страницы">
+        <a href="#faults"
+          >Симптомы<img
+            class="icon"
+            src="assets/icons/chevron-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true" /></a
+        ><a href="#prepare"
+          >Перед визитом<img
+            class="icon"
+            src="assets/icons/chevron-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true" /></a
+        ><a href="#questions"
+          >Частые вопросы<img
+            class="icon"
+            src="assets/icons/chevron-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+        /></a>
+      </nav>
+      <div id="checks">
+        <section class="section" id="faults">
+          <div class="section-head">
+            <h2>Что случилось с телефоном?</h2>
+            <p>Каждая карточка открывает свою подсказку по проверке.</p>
+          </div>
+          <div class="card-grid">
+            <article class="surface service-card">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/smartphone.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h3>Разбит экран</h3>
+              <p>Проверяем изображение, сенсор и реакцию на нажатия после удара.</p>
+              <a href="diagnostics.html?device=phone&amp;symptom=display" class="quiet-link"
+                >Проверить экран<img
+                  class="icon"
+                  src="assets/icons/arrow-up-right.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></a>
+            </article>
+            <article class="surface service-card" id="battery">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/battery-charging.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h3>Быстро разряжается</h3>
+              <p>Уточняем, при какой нагрузке уходит заряд и выключается ли телефон внезапно.</p>
+              <a href="diagnostics.html?device=phone&amp;symptom=battery" class="quiet-link"
+                >Проверить аккумулятор<img
+                  class="icon"
+                  src="assets/icons/arrow-up-right.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></a>
+            </article>
+            <article class="surface service-card" id="charging">
+              <span class="icon-tile" aria-hidden="true"
+                ><img
+                  class="icon"
+                  src="assets/icons/plug.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></span>
+              <h3>Не заряжается</h3>
+              <p>Проверяем зарядку с исправным совместимым кабелем и адаптером.</p>
+              <a href="diagnostics.html?device=phone&amp;symptom=charging" class="quiet-link"
+                >Проверить зарядку<img
+                  class="icon"
+                  src="assets/icons/arrow-up-right.svg"
+                  alt=""
+                  width="24"
+                  height="24"
+                  aria-hidden="true"
+              /></a>
+            </article>
+          </div>
+        </section>
+      </div>
+      <section class="section split" id="prepare">
+        <div class="surface card">
+          <div class="section-head"><h2>Перед визитом в мастерскую</h2></div>
+          <ul class="checks">
+            <li>
+              <img
+                class="icon"
+                src="assets/icons/circle-check.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />
+              <p>Укажите модель телефона и условия, при которых появляется сбой.</p>
+            </li>
+            <li>
+              <img
+                class="icon"
+                src="assets/icons/circle-check.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />
+              <p>Если устройство сухое и работает, сохраните важные фото и документы.</p>
+            </li>
+            <li>
+              <img
+                class="icon"
+                src="assets/icons/circle-check.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />
+              <p>При проблемах с зарядкой запишите, с какими кабелем и адаптером она появляется.</p>
+            </li>
+          </ul>
+        </div>
+        <figure class="photo split-photo">
+          <img
+            src="assets/photos/bench-soldering.jpg"
+            width="950"
+            height="1425"
+            alt="Рабочее место мастера по ремонту электроники"
+            decoding="async"
+            loading="lazy"
+          />
+          <figcaption>
+            <a href="https://www.pexels.com/photo/a-man-fixing-an-electronics-9242260/"
+              >Фото Pexels</a
+            >
+          </figcaption>
+        </figure>
+      </section>
+      <section class="section" id="questions">
+        <div class="section-head"><h2>Частые вопросы</h2></div>
+        <div class="surface faq-wrap">
+          <details class="faq" open>
+            <summary>Что делать, если телефон намок?</summary>
+            <p>
+              Отключите зарядку. Если можете безопасно выключить устройство, сделайте это. Запишите,
+              когда оно намокло.
+            </p>
+          </details>
+          <details class="faq">
+            <summary>Что сохранить перед ремонтом?</summary>
+            <p>
+              Если телефоном можно пользоваться, скопируйте фото и документы. Перед сдачей
+              проверьте, что резервная копия открывается.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="section cta-panel">
+        <div>
+          <h2>Составьте черновик записи</h2>
+          <p>Опишите, что изменилось после падения, намокания или подключения зарядки.</p>
+        </div>
+        <a href="booking.html" class="button"
+          >Открыть форму<img
+            class="icon icon-white"
+            src="assets/icons/arrow-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+        /></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p>Мастерская ремонта ПК и телефонов</p>
+        </div>
+        <nav class="footer-nav" aria-label="Услуги">
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="computer.html">Ремонт ПК</a></li>
+            <li><a href="phone.html">Ремонт телефонов</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Помощь">
+          <h3>Помощь</h3>
+          <ul>
+            <li><a href="diagnostics.html">Диагностика</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="journal.html">Журнал</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </nav>
+        <p class="footnote">Учебный проект. Заявки не отправляются.</p>
+      </div>
+    </footer>
+  </body>
+</html>

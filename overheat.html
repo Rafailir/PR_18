@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Почему компьютер греется и шумит | Журнал Emil</title>
+    <meta
+      name="description"
+      content="Проверьте вентиляцию и нагрузку компьютера. Узнайте, какие признаки записать и когда стоит выключить устройство."
+    />
+    <meta name="theme-color" content="#f3f5fa" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/wrench.svg" />
+    <link rel="stylesheet" href="assets/fonts/rubik.css" />
+    <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link button" href="#main">К содержанию</a>
+    <header class="site-header">
+      <div class="wrap masthead">
+        <div class="masthead-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p class="brand-description">Мастерская ПК и телефонов</p>
+        </div>
+        <div class="masthead-quick">
+          <a href="prices.html" class="quiet-link"
+            >Калькулятор<img
+              class="icon"
+              src="assets/icons/arrow-up-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true" /></a
+          ><a href="booking.html" class="button"
+            >Подготовить заявку<img
+              class="icon icon-white"
+              src="assets/icons/arrow-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+          /></a>
+        </div>
+        <button
+          class="menu-button"
+          type="button"
+          aria-expanded="false"
+          aria-controls="main-nav"
+          hidden
+        >
+          <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Меню</span>
+        </button>
+      </div>
+      <nav class="site-nav" id="main-nav" aria-label="Основное меню">
+        <ul class="wrap">
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <a href="computer.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/laptop.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт ПК</a
+            >
+          </li>
+          <li>
+            <a href="phone.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/smartphone.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Ремонт телефонов</a
+            >
+          </li>
+          <li>
+            <a href="diagnostics.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/scan-line.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Диагностика</a
+            >
+          </li>
+          <li>
+            <a href="prices.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/calculator.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Цены</a
+            >
+          </li>
+          <li>
+            <a href="journal.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/book-open.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Журнал</a
+            >
+          </li>
+          <li class="nav-booking">
+            <a href="booking.html"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/clipboard-list.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+              />Запись</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="wrap" id="main" tabindex="-1">
+      <nav class="breadcrumbs" aria-label="Путь к странице">
+        <ol>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li><a href="journal.html">Журнал</a></li>
+          <li>
+            <img
+              class="icon"
+              src="assets/icons/chevron-right.svg"
+              alt=""
+              width="24"
+              height="24"
+              aria-hidden="true"
+            />
+          </li>
+          <li aria-current="page">Перегрев ПК</li>
+        </ol>
+      </nav>
+      <section class="article-title">
+        <h1>Почему компьютер сильно греется</h1>
+        <p class="lead">
+          Если ПК шумит и замедляется под нагрузкой, начните с вентиляции, нагрузки и условий сбоя.
+        </p>
+      </section>
+      <div class="article-grid">
+        <nav class="surface article-index" aria-label="Содержание статьи">
+          <h2>В статье</h2>
+          <ol>
+            <li><a href="#air">Доступ воздуха</a></li>
+            <li><a href="#load">Проверка нагрузки</a></li>
+            <li><a href="#notes">Описание сбоя</a></li>
+            <li><a href="#stop">Когда остановиться</a></li>
+          </ol>
+        </nav>
+        <article class="surface article-body">
+          <figure class="photo article-photo">
+            <img
+              src="assets/photos/laptop-repair.jpg"
+              width="950"
+              height="633"
+              alt="Мастер работает с разобранным ноутбуком"
+              decoding="async"
+              fetchpriority="high"
+            />
+            <figcaption>
+              <a href="https://www.pexels.com/photo/a-man-fixing-a-laptop-7639370/">Фото Pexels</a>
+            </figcaption>
+          </figure>
+          <section id="air">
+            <h2>1. Проверьте доступ воздуха</h2>
+            <p>
+              Поставьте ноутбук на ровный твёрдый стол. Мягкая поверхность может перекрывать
+              отверстия, через которые поступает воздух.
+            </p>
+          </section>
+          <section id="load">
+            <h2>2. Сравните нагрузку</h2>
+            <p>
+              Отметьте, появляется ли шум в простое или только после запуска игры или тяжёлой
+              программы. Запишите название программы.
+            </p>
+          </section>
+          <section id="notes">
+            <h2>3. Запишите, как проявляется сбой</h2>
+            <p>
+              Для осмотра понадобятся модель, время до перегрева и описание шума. Если компьютер
+              выключился, запишите, на каком действии это произошло.
+            </p>
+          </section>
+          <section id="stop">
+            <h2>Когда прекратить работу</h2>
+            <p>
+              Если появился запах гари или устройство снова резко выключается, прекратите
+              использование и подготовьте сведения для осмотра.
+            </p>
+          </section>
+        </article>
+      </div>
+      <section class="section cta-panel">
+        <div>
+          <h2>Подобрать проверку для компьютера</h2>
+          <p>В диагностике можно сразу выбрать перегрев или шум.</p>
+        </div>
+        <a href="diagnostics.html?device=pc&amp;symptom=heat" class="button"
+          >К диагностике<img
+            class="icon icon-white"
+            src="assets/icons/arrow-right.svg"
+            alt=""
+            width="24"
+            height="24"
+            aria-hidden="true"
+        /></a>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Emil, главная"
+            ><span class="brand-mark" aria-hidden="true"
+              ><img
+                class="icon icon-white"
+                src="assets/icons/wrench.svg"
+                alt=""
+                width="24"
+                height="24"
+                aria-hidden="true"
+            /></span>
+            Emil</a
+          >
+          <p>Мастерская ремонта ПК и телефонов</p>
+        </div>
+        <nav class="footer-nav" aria-label="Услуги">
+          <h3>Услуги</h3>
+          <ul>
+            <li><a href="computer.html">Ремонт ПК</a></li>
+            <li><a href="phone.html">Ремонт телефонов</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Помощь">
+          <h3>Помощь</h3>
+          <ul>
+            <li><a href="diagnostics.html">Диагностика</a></li>
+            <li><a href="prices.html">Цены</a></li>
+            <li><a href="journal.html">Журнал</a></li>
+            <li><a href="booking.html">Запись</a></li>
+          </ul>
+        </nav>
+        <p class="footnote">Учебный проект. Заявки не отправляются.</p>
+      </div>
+    </footer>
+  </body>
+</html>
